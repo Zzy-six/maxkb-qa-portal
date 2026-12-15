@@ -1,0 +1,10 @@
+.env
+backups/
+vms/
+temp/
+kuma/
+model/
+*.gguf
+__pycache__/
+*.pyc
+.venv/
