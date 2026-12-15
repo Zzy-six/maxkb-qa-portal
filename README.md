@@ -83,7 +83,7 @@ docker --version && docker compose version
 ### 步骤二：拉取项目并启动编排
 
 ```bash
-git clone <你的仓库地址> maxkb-qa-portal
+git clone https://github.com/Zzy-six/maxkb-qa-portal.git maxkb-qa-portal
 cd maxkb-qa-portal
 cp .env.example .env          # 修改其中的数据库密码
 docker compose up -d
